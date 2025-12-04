@@ -40,7 +40,15 @@ Exemple:
 '''
 
 def fibonacci(fibonacci_number):
-    # Write here your code
+    if not insinstance(fibonacci_number, int):
+        raise ValueError("El numero tiene que ser entero")
+    elif fibonacci_number < 0:
+        raise ValueError("El numero tiene que ser positivo")
+    else:
+        a, b = 0, 1
+    for _ in range(fibonacci_number):
+        a, b = b, a + b
+    return a
     pass
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
