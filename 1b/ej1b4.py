@@ -66,6 +66,11 @@ import numpy as np
 
 def results(list_numbers):
     # Write here your code
+    average = np.mean(list_numbers)
+    std = np.std(list_numbers)
+    print("Average: ", {round(average, 2)})
+    print("Standard deviation: ", {round(std, 2)})
+    return average, std
     pass
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
