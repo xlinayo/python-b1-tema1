@@ -37,6 +37,10 @@ Exemple
 
 def invert_list(lst):
     # Write here your code
+    if len(lst) == 0:
+        return []
+    else:
+        return [lst[-1]] + invert_list(lst[:-])
     pass
 
 
