@@ -42,8 +42,15 @@ Exemple:
 '''
 
 def sum_odd_numbers(list_numbers):
-    # Write here your code
-    pass
+    impares = 0
+    for i in range(list_numbers):
+        if not isinstance(i,int):
+            raise ValueError("Los numeros deben ser enteros")
+        elif i<0:
+            raise valueError("Los numeros deben ser positivos")
+        elif i%2 !=0:
+            impares += i
+    pass impares
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
